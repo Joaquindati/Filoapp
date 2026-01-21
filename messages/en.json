@@ -1,0 +1,24 @@
+{
+    "HomePage": {
+        "title": "PhiloGame",
+        "subtitle": "Challenge the greatest minds in history.",
+        "subtitleHighlight": "Win by reasoning.",
+        "enter": "Enter the Agora",
+        "back": "Back to Agora",
+        "challengePlaceholder": "Challenge the philosopher..."
+    },
+    "Philosophers": {
+        "socrates": {
+            "name": "Socrates",
+            "description": "The gadfly of Athens. Expect questions, not answers."
+        },
+        "nietzsche": {
+            "name": "Nietzsche",
+            "description": "Philosophizes with a hammer. God is dead, and we have killed him."
+        },
+        "kant": {
+            "name": "Kant",
+            "description": "Act only according to that maxim whereby you can, at the same time, will that it should become a universal law."
+        }
+    }
+}

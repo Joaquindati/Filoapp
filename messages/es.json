@@ -1,0 +1,24 @@
+{
+    "HomePage": {
+        "title": "PhiloGame",
+        "subtitle": "Desafía a las mentes más grandes de la historia.",
+        "subtitleHighlight": "Gana razonando.",
+        "enter": "Entrar al Ágora",
+        "back": "Volver al Ágora",
+        "challengePlaceholder": "Desafía al filósofo..."
+    },
+    "Philosophers": {
+        "socrates": {
+            "name": "Sócrates",
+            "description": "El tábano de Atenas. Espera preguntas, no respuestas."
+        },
+        "nietzsche": {
+            "name": "Nietzsche",
+            "description": "Filosofa a martillazos. Dios ha muerto, y nosotros lo hemos matado."
+        },
+        "kant": {
+            "name": "Kant",
+            "description": "Obra solo según aquella máxima por la cual puedas querer que al mismo tiempo se convierta en ley universal."
+        }
+    }
+}
